@@ -309,8 +309,8 @@ have no gold answer) and **v2** (72 harder questions across `narrative_deep`,
 ### Generation
 
 A 27-question systematic sample of v1 (5 per type), generated with
-`qwen2.5:7b-instruct` and every claim judged by hand against its source
-([`docs/eval_rubric.md`](docs/eval_rubric.md)). Current canonical run (Round 17),
+`qwen2.5:7b-instruct` and Evaluation labels were made by an AI model (Claude) against its source
+([`docs/eval_rubric.md`](docs/eval_rubric.md)) and have not yet been checked by a human expert. Current canonical run (Round 17),
 with the range over four meaning-preserving prompt wordings beside it, since a
 single wording's numbers move by more than most single-round changes:
 
