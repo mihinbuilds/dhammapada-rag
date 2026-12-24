@@ -308,9 +308,10 @@ have no gold answer) and **v2** (72 harder questions across `narrative_deep`,
 
 ### Generation
 
-A 27-question systematic sample of v1 (5 per type), generated with
-`qwen2.5:7b-instruct` and Evaluation labels were made by an AI model (Claude) against its source
-([`docs/eval_rubric.md`](docs/eval_rubric.md)) and have not yet been checked by a human expert. Current canonical run (Round 17),
+A 27-question systematic sample of v1 (5 per type) was answered by
+`qwen2.5:7b-instruct`. An AI model (Claude) judged every claim against its
+source ([`docs/eval_rubric.md`](docs/eval_rubric.md)). No human expert has
+checked these judgments yet. Current canonical run (Round 17),
 with the range over four meaning-preserving prompt wordings beside it, since a
 single wording's numbers move by more than most single-round changes:
 
@@ -329,7 +330,7 @@ python -m dhammapada_rag.eval.generation_metrics     # → data/eval/generation_
 python -m dhammapada_rag.eval.aggregate_generation   # → data/eval/generation_metrics.json
 ```
 
-Re-running generation replaces the claims, so the hand judgments must be redone
+Re-running generation replaces the claims, so the AI judgments must be redone
 before aggregating. Round-by-round history: [`docs/evaluation.md`](docs/evaluation.md).
 
 ![Evaluation dashboard](docs/img/evaluation.png)
